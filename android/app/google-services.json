@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "120558104624",
+    "project_id": "farmermarket-3b65f",
+    "storage_bucket": "farmermarket-3b65f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120558104624:android:806390981bd2ff4a8b3df5",
+        "android_client_info": {
+          "package_name": "com.example.farmer_market"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDA2RAZ8GQvJZbYz-Rkz9nouSnkzbv3K_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
